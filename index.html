@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="sv">  
+<head> 
+  <meta charset="UTF-8">  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+  <meta name="description" content="TechStore - Din pålitliga källa för nya och begagnade datorer, laptops och gaming-utrustning. Hitta de bästa priserna på högkvalitativ datorutrustning.">
+  <meta name="keywords" content="2026-data, lastest version, latestes CPU, AMD Ryzen 9 7950X3D Socket AM5/ 16-kärnor / 4.2 GHz / 128 MB">
+  <title>TechStore</title> 
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"> <!-- Laddar Bootstrap via CDN -->
+  <link rel="stylesheet" href="style.css">  
+  <link rel="stylesheet" href="kontakt.html">
+</head>
+<body> 
+  <nav class="navbar navbar-expand-lg"> <!-- Bootstrap navbar som expanderar på stora skärmar -->
+    <div class="container"> <!-- Centrerar innehållet -->
+      <a class="navbar-brand" href="index.html">TechStore</a> <!-- Logotyp längst till vänster -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#meny"> <!-- Hamburgarmeny-knapp för mobil -->
+        <span class="navbar-toggler-icon"></span> <!-- Ikonen för hamburgarmenyn, inverterad för mörk bakgrund -->
+      </button>
+      <div class="collapse navbar-collapse" id="meny"> <!-- Menyn som döljs/visas på mobil -->
+        <ul class="navbar-nav ms-auto"> <!-- Lista med navigeringslänkar, ms-auto skjuter dem till höger -->
+          <li class="nav-item"><a class="nav-link" href="#produkter">Produkter</a></li> <!-- Länk till produktsektionen -->
+          <li class="nav-item"><a class="nav-link" href="kontakt.html">Kontakt</a></li> <!-- Länk till kontaktsektionen -->
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PRODUKTER -->
+  <section id="produkter" class="container mt-5"> <!-- Produktsektionen, mt-5 ger mellanrum uppåt -->
+    <h2 class="mb-4">Våra produkter</h2> <!-- Rubrik, mb-4 ger mellanrum nedåt -->
+    <div class="row g-4"> <!-- Bootstrap rad, g-4 ger mellanrum mellan korten -->
+
+      <div class="col-md-4"> <!-- Kolumn som tar 4/12 delar på mellanstora skärmar -->
+        <div class="produkt-kort"> <!-- klass för själva produktkortet -->
+          <h3>Gaming PC</h3> <!-- Produktnamn -->
+          <p><strong>15 999 kr</strong></p> <!-- Pris i fetstil -->
+          <button class="btn btn-dark">Köp nu</button> <!-- Mörk Bootstrap knapp -->
+        </div>
+      </div>
+
+      <div class="col-md-4"> <!-- Andra kolumnen -->
+        <div class="produkt-kort">
+          <h3>Laptop Pro</h3>
+          <p><strong>9 999 kr</strong></p>
+          <button class="btn btn-dark">Köp nu</button>
+        </div>
+      </div>
+
+      <div class="col-md-4"> <!-- Tredje kolumnen -->
+        <div class="produkt-kort">
+          <h3>Stationär Dator</h3>
+          <p><strong>7 499 kr</strong></p>
+          <button class="btn btn-dark">Köp nu</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer> <!-- Sidfoten längst ner -->
+    <p>© 2026 TechStore. Alla rättigheter förbehållna.</p> <!-- Copyrighttext -->
+    <p>info@techstore.se | 08-123 456 78</p> <!-- Kontaktinformation -->
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script> <!-- Laddar Bootstrap JavaScript via CDN -->
+  <script src="script.js"></script> <!-- Laddar vår egna JavaScript-fil -->
+
+</body> <!-- Stänger body -->
+</html> <!-- Stänger HTML-dokumentet -->

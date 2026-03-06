@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt-TechStore</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">TechStore</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#meny">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="meny">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html#produkter">Produkter</a></li>
+          <li class="nav-item"><a class="nav-link" href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
+    </div>
+</nav>
+
+  <!-- KONTAKTFORMULÄR -->
+<!-- KONTAKTFORMULÄR -->
+<section class="container mt-5"> <!-- Kontaktsektionen, mt-5 ger mellanrum uppåt -->
+  <h2 class="mb-4">Kontakta oss</h2> <!-- Rubrik, mb-4 ger mellanrum nedåt -->
+  <div class="row"> <!-- Bootstrap rad som håller formuläret -->
+    <div class="col-md-6"> <!-- Formuläret tar halva bredden på stora skärmar -->
+      <div class="mb-3"> <!-- Wrapper runt namnfältet, mb-3 ger mellanrum nedåt -->
+        <label class="form-label">Namn</label>
+        <input type="text" class="form-control" id="namn" placeholder="Ditt namn"> <!-- Textfält för namn, form-control ger Bootstrap-styling -->
+      </div>
+      <div class="mb-3"> 
+        <label class="form-label">E-post</label> <!-- Etikett som visas ovanför e-postfältet -->
+        <input type="email" class="form-control" id="epost" placeholder="din@email.com"> <!-- E-postfält, type=email kontrollerar giltigt format -->
+      </div>
+      <div class="mb-3"> 
+        <label class="form-label">Meddelande</label> <!-- Etikett som visas ovanför meddelandefältet -->
+        <textarea class="form-control" id="meddelande" rows="4" placeholder="Skriv ditt meddelande..."></textarea> <!-- Stort textfält, rows=4 ger fyra raders höjd -->
+      </div>
+      <button class="btn btn-dark" onclick="skickaFormular()">Skicka</button> <!-- Knapp som anropar skickaFormular() i script.js -->
+      <p id="bekräftelse" style="display:none; color:green; margin-top:10px;">Tack! Vi återkommer snart.</p> <!-- Bekräftelsetext, dold från början och visas i grönt när formuläret skickas -->
+    </div>
+  </div>
+</section>
+
+  <!-- FOOTER -->
+<footer>
+    <p>© 2024 TechStore. Alla rättigheter förbehållna.</p>
+    <p>info@techstore.se | 08-123 456 78</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

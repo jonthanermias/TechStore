@@ -1,0 +1,32 @@
+body {
+background-color: #f8f9fa;  
+}
+
+.navbar {
+background-color: #343a40;  
+}
+/* Gör navbar-texten vit */
+.navbar-brand, .nav-link {
+color: white !important; /* !important behövs för att skriva över Bootstraps standard */
+}
+
+/* Stil för varje produktkort */
+.produkt-kort {
+border: 1px solid #ccc; 
+border-radius: 8px;  
+padding: 20px;  
+background-color: white;  
+text-align: center; 
+}
+/* Stil för produktnamnet inuti kortet */
+.produkt-kort h4 {
+margin-top: 10px; /* Mellanrum ovanför produktnamnet */
+}
+
+footer {
+background-color: #343a40; 
+color: white; 
+text-align: center;
+padding: 20px; 
+margin-top: 40px;
+}
